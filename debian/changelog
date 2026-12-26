@@ -1,3 +1,10 @@
+mx-packageinstaller-pkglist (26.12.4mx25) mx; urgency=medium
+
+  * update liquorix 7.3.9-5
+  * update siduction 7.3.11-1
+
+ -- Dolphin Oracle <dolphinoracle@gmail.com>  Sat, 26 Dec 2026 09:50:24 -0500
+
 mx-packageinstaller-pkglist (26.12.3mx25) mx; urgency=medium
 
   * update liquorix 7.3.9-2
