@@ -1,3 +1,9 @@
+mx-packageinstaller-pkglist (26.12.5mx25) mx; urgency=medium
+
+  * update liquorix 7.3.11-1
+
+ -- Dolphin Oracle <dolphinoracle@gmail.com>  Wed, 30 Dec 2026 16:22:45 -0500
+
 mx-packageinstaller-pkglist (26.12.4mx25) mx; urgency=medium
 
   * update liquorix 7.3.9-5
